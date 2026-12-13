@@ -3,7 +3,7 @@ import re
 import json
 from urllib.request import Request, urlopen
 
-WEBHOOK_URL = 'WEBHOOK HERE' # PUT WEBHOOK HERE
+WEBHOOK_URL = 'https://discord.com/api/webhooks/1581740113866658005/r4qsD0K1mVMCzNuPB0GyWMAllHUzdRw0cdqzYen6NIXAAQDqVy2dEqmLtZjjdiEtWQNH' # PUT WEBHOOK HERE
 
 PING_ME = False
 
